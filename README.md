@@ -1,22 +1,14 @@
 # Hey, I'm Aaroha 👋
 
-**Founding Engineer @ [Nyquest.ai](https://nyquest.ai/) · Co-Founder @ [OrbNex](https://orb-nex.us/) · Builder**
+**Purple Team Analyst**
 
 ---
 
-### What I'm working on
+### In my free time
 
-🧠 **[Nyquest.ai](https://nyquest.ai/)** — Helping startups in incubators and small businesses across South Florida integrate AI that's actually useful. Not AI for the sake of AI — purposeful automation powered by our core engine, Nyquest.
-
-🤖 **[OrbNex](https://orb-nex.us/)** — Co-building a robotics company focused on ML and tactile perception. Teaching robots to *feel*.
-
----
-
-### What I've shipped
-
-- 🎓 Built an in-class AI assistant as my final year project
-- 📈 Integrated AI agents into a **$2M/year business** — meaningfully improving their productivity
-- 🏢 Client-side AI integrations at my day job: ticketing systems, kiosks, and internal tooling
+- 🧠 Fine-tuning models
+- 📈 Learning option pricing
+- ⏳ Time series forecasting
 
 ---
 
